@@ -12,13 +12,14 @@ A custom [[https://karabiner-elements.pqrs.org/][Karabiner Elements]] configurat
 
 * Profiles
 
-Three profiles optimized for different keyboards:
+Four profiles optimized for different keyboards:
 
 | Profile          | Keyboard                  |
 |------------------+---------------------------|
 | =mac-default=    | Built-in MacBook keyboard |
 | =logi-ergonomic= | Logitech Ergo K860        |
 | =glove80=        | MoErgo Glove80 split keyboard |
+| =warrior=        | Multilaser Warrior (PC layout, ABNT2, USB) |
 
 * Features
 
